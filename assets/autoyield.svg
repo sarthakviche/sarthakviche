@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="620" viewBox="-20 -20 440 620">
 <defs>
-<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b26"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
-<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b7a6e8" stop-opacity=".10"/><stop offset=".55" stop-color="#b7a6e8" stop-opacity="0"/></linearGradient>
-<linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b7a6e8" stop-opacity=".9"/><stop offset="1" stop-color="#b7a6e8" stop-opacity="0"/></linearGradient>
-<clipPath id="k"><rect x="32" y="30" width="60" height="60" rx="14"/></clipPath>
-<style>.h{font:600 27px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.5px;fill:#f0f3f8}.l{font:500 11px 'SF Mono','JetBrains Mono',Consolas,monospace;letter-spacing:1.6px;fill:#b7a6e8}.d{font:400 15px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#9aa4b5}</style></defs>
-<rect x=".5" y=".5" width="599" height="209" rx="16" fill="url(#b)"/>
-<rect x=".5" y=".5" width="599" height="209" rx="16" fill="url(#w)" stroke="#2a3140"/>
-<rect x="32" y="0" width="300" height="1.5" fill="url(#e)"/>
-<rect x="32" y="30" width="60" height="60" rx="14" fill="#1b1730"/><g stroke="#b7a6e8" stroke-width="2" fill="none"><circle cx="62" cy="60" r="19"/><path d="M55 43v34M69 43v34M45 53h34M45 67h34" stroke-opacity=".55"/></g><rect x="55" y="53" width="14" height="14" fill="#b7a6e8"/>
-<text x="110" y="60" class="h">AutoYield-AI</text><text x="110" y="82" class="l">COMPUTER VISION · IEEE RESEARCH</text>
-<text x="32" y="128" class="d">AutoYield-AI is an automated quality inspector for semiconductor</text><text x="32" y="151" class="d">wafers that finds defects and explains the likely cause. Accepted</text><text x="32" y="174" class="d">at IEEE.</text></svg>
+<clipPath id="k"><rect width="400" height="580" rx="26"/></clipPath>
+<clipPath id="t"><rect width="60" height="60" rx="30"/></clipPath>
+<filter id="s" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="h" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="18"/></filter>
+<style>.h{font:600 38px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.9px;fill:#fff}.l{font:500 13px 'SF Mono','JetBrains Mono',Consolas,monospace;letter-spacing:1.8px;fill:#efe4ff}.d{font:400 19px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#c3c8d4}.m{font:600 17px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#fff;text-decoration:underline}</style></defs>
+<rect x="30" y="360" width="340" height="220" rx="60" fill="#6b2cff" opacity=".28" filter="url(#h)"/>
+<g clip-path="url(#k)"><rect width="400" height="580" fill="#0a0b10"/><g filter="url(#s)"><ellipse cx="330" cy="390" rx="150" ry="90" fill="#2a1280" opacity="0.8"><animate attributeName="cx" values="330;270;330" dur="13s" repeatCount="indefinite"/></ellipse><ellipse cx="60" cy="500" rx="170" ry="80" fill="#2a1280" opacity="1"><animate attributeName="cx" values="60;130;60" dur="11s" repeatCount="indefinite"/></ellipse><ellipse cx="300" cy="500" rx="180" ry="75" fill="#6b2cff" opacity="1"><animate attributeName="cx" values="300;210;300" dur="9s" repeatCount="indefinite"/></ellipse><ellipse cx="130" cy="560" rx="170" ry="70" fill="#a96bff" opacity="1"><animate attributeName="cx" values="130;210;130" dur="8s" repeatCount="indefinite"/></ellipse><ellipse cx="340" cy="575" rx="130" ry="55" fill="#a96bff" opacity="0.95"><animate attributeName="cx" values="340;270;340" dur="10s" repeatCount="indefinite"/></ellipse><ellipse cx="200" cy="602" rx="190" ry="48" fill="#efe4ff" opacity="0.95"><animate attributeName="cx" values="200;240;200" dur="7s" repeatCount="indefinite"/></ellipse></g></g>
+<rect x=".75" y=".75" width="398.5" height="578.5" rx="25.5" fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="1.5"/>
+<g transform="translate(36,36)"><g clip-path="url(#t)"><rect width="60" height="60" fill="#1b1730"/><g stroke="#cbbcff" stroke-width="2" fill="none"><circle cx="30" cy="30" r="19"/><path d="M23 13v34M37 13v34M13 23h34M13 37h34" stroke-opacity=".55"/></g><rect x="23" y="23" width="14" height="14" fill="#cbbcff"/></g><circle cx="30" cy="30" r="29.5" fill="none" stroke="#fff" stroke-opacity=".16"/></g>
+<text x="36" y="154" class="h">AutoYield-AI</text><text x="36" y="183" class="l">COMPUTER VISION · IEEE</text>
+<text x="36" y="228" class="d">AutoYield-AI is an automated quality</text><text x="36" y="257" class="d">inspector for semiconductor wafers</text><text x="36" y="286" class="d">that finds defects and explains the</text><text x="36" y="315" class="d">likely cause. Accepted at IEEE.</text><text x="36" y="360" class="m">View project</text></svg>

@@ -43,12 +43,12 @@ Computer vision and explainable models, from training to dashboard.
 
 <div align="center">
 
-<a href="https://github.com/DevanshNarlawar06/voyagehack-relay"><img width="49%" src="assets/relay.svg" alt="Relay" /></a>
-<a href="https://github.com/DevanshNarlawar06/Tech-4-Bharat-Haathsetu"><img width="49%" src="assets/haatsetu.svg" alt="HaatSetu" /></a>
-<a href="https://github.com/sarthakviche/m1m-business-workflow-agent"><img width="49%" src="assets/munim.svg" alt="Munim" /></a>
-<a href="https://github.com/sarthakviche/belfort"><img width="49%" src="assets/belfort.svg" alt="Belfort" /></a>
-<a href="https://github.com/sarthakviche/AutoYeildAI"><img width="49%" src="assets/autoyield.svg" alt="AutoYield-AI" /></a>
-<a href="https://github.com/sarthakviche/SERA-Securities-Engine-for-Regulatory-Action"><img width="49%" src="assets/sera.svg" alt="SERA" /></a>
+<a href="https://github.com/DevanshNarlawar06/voyagehack-relay"><img width="32%" src="assets/relay.svg" alt="Relay" /></a>
+<a href="https://github.com/DevanshNarlawar06/Tech-4-Bharat-Haathsetu"><img width="32%" src="assets/haatsetu.svg" alt="HaatSetu" /></a>
+<a href="https://github.com/sarthakviche/m1m-business-workflow-agent"><img width="32%" src="assets/munim.svg" alt="Munim" /></a>
+<a href="https://github.com/sarthakviche/belfort"><img width="32%" src="assets/belfort.svg" alt="Belfort" /></a>
+<a href="https://github.com/sarthakviche/AutoYeildAI"><img width="32%" src="assets/autoyield.svg" alt="AutoYield-AI" /></a>
+<a href="https://github.com/sarthakviche/SERA-Securities-Engine-for-Regulatory-Action"><img width="32%" src="assets/sera.svg" alt="SERA" /></a>
 
 **Try them live:** [Relay](https://relay-hr-console.vercel.app) · [HaatSetu](https://haathsetu.vercel.app/landing) · [Munim](https://munim-landing.vercel.app) · [Belfort](https://belfort-ai-learn.vercel.app/)
 
