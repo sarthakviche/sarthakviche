@@ -1,11 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="262" viewBox="0 0 600 262">
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="210" viewBox="0 0 600 210">
 <defs>
-<linearGradient id="b" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="262"><stop offset="0" stop-color="#b38cff"/><stop offset=".5" stop-color="#2a3142"/><stop offset="1" stop-color="#b38cff"/><animateTransform attributeName="gradientTransform" type="rotate" from="0 300 131" to="360 300 131" dur="8s" repeatCount="indefinite"/></linearGradient>
-<radialGradient id="r" cx="1" cy="0" r="1"><stop offset="0" stop-color="#b38cff" stop-opacity=".28"/><stop offset="1" stop-color="#b38cff" stop-opacity="0"/></radialGradient>
-<style>.l{font:600 11px 'SF Mono','JetBrains Mono',Consolas,monospace;letter-spacing:2px;fill:#b38cff}.h{font:600 30px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.6px;fill:#fff}.d{font:400 14px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#aab2c0}.t{font:500 11px 'SF Mono','JetBrains Mono',Consolas,monospace;fill:#b38cff}.s{font:700 34px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:-1px;fill:#fff;text-anchor:end}.c{font:400 11px 'SF Mono','JetBrains Mono',Consolas,monospace;fill:#7d8590;text-anchor:end}
-.g{animation:p 4s ease-in-out infinite}@keyframes p{0%,100%{opacity:.6}50%{opacity:1}}</style></defs>
-<rect x="1" y="1" width="598" height="260" rx="18" fill="#0d1117" stroke="url(#b)" stroke-width="1.5"/>
-<rect x="1" y="1" width="598" height="260" rx="18" fill="url(#r)" class="g"/>
-<text x="32" y="38" class="l">IEEE · PUBLISHED &amp; ACCEPTED</text><text x="32" y="82" class="h">AutoYield-AI</text>
-<text x="568" y="64" class="s">IEEE</text><text x="568" y="84" class="c">accepted</text>
-<text x="32" y="118" class="d">Autonomous wafer-quality pipeline: EfficientNet-B0 defect detection,</text><text x="32" y="139" class="d">Grad-CAM heatmaps, drift monitoring that triggers synthetic data, and</text><text x="32" y="160" class="d">GenAI root-cause summaries.</text><rect x="32" y="214" width="69" height="24" rx="12" fill="#b38cff" fill-opacity=".12" stroke="#b38cff" stroke-opacity=".35"/><text x="66.5" y="230" text-anchor="middle" class="t">PyTorch</text><rect x="109" y="214" width="62" height="24" rx="12" fill="#b38cff" fill-opacity=".12" stroke="#b38cff" stroke-opacity=".35"/><text x="140.0" y="230" text-anchor="middle" class="t">Vision</text><rect x="179" y="214" width="69" height="24" rx="12" fill="#b38cff" fill-opacity=".12" stroke="#b38cff" stroke-opacity=".35"/><text x="213.5" y="230" text-anchor="middle" class="t">FastAPI</text></svg>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b26"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b7a6e8" stop-opacity=".10"/><stop offset=".55" stop-color="#b7a6e8" stop-opacity="0"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b7a6e8" stop-opacity=".9"/><stop offset="1" stop-color="#b7a6e8" stop-opacity="0"/></linearGradient>
+<clipPath id="k"><rect x="32" y="30" width="60" height="60" rx="14"/></clipPath>
+<style>.h{font:600 27px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;letter-spacing:-.5px;fill:#f0f3f8}.l{font:500 11px 'SF Mono','JetBrains Mono',Consolas,monospace;letter-spacing:1.6px;fill:#b7a6e8}.d{font:400 15px 'SF Pro Display','Inter','Segoe UI',-apple-system,Helvetica,Arial,sans-serif;fill:#9aa4b5}</style></defs>
+<rect x=".5" y=".5" width="599" height="209" rx="16" fill="url(#b)"/>
+<rect x=".5" y=".5" width="599" height="209" rx="16" fill="url(#w)" stroke="#2a3140"/>
+<rect x="32" y="0" width="300" height="1.5" fill="url(#e)"/>
+<rect x="32" y="30" width="60" height="60" rx="14" fill="#1b1730"/><g stroke="#b7a6e8" stroke-width="2" fill="none"><circle cx="62" cy="60" r="19"/><path d="M55 43v34M69 43v34M45 53h34M45 67h34" stroke-opacity=".55"/></g><rect x="55" y="53" width="14" height="14" fill="#b7a6e8"/>
+<text x="110" y="60" class="h">AutoYield-AI</text><text x="110" y="82" class="l">COMPUTER VISION · IEEE RESEARCH</text>
+<text x="32" y="128" class="d">AutoYield-AI is an automated quality inspector for semiconductor</text><text x="32" y="151" class="d">wafers that finds defects and explains the likely cause. Accepted</text><text x="32" y="174" class="d">at IEEE.</text></svg>
