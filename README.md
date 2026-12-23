@@ -3,17 +3,18 @@
 <img width="100%" src="assets/hero.svg" alt="Sarthak Viche" />
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0d1117?style=for-the-badge&logo=linkedin&logoColor=FFB47A)](https://www.linkedin.com/in/sarthakviche/)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=carrd&logoColor=FFB47A)](https://sarthakviche.carrd.co/)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-0d1117?style=for-the-badge&logo=vercel&logoColor=FFB47A)](https://sarthakviche-tech.vercel.app/)
+[![Website](https://img.shields.io/badge/PERSONAL%20SITE-0d1117?style=for-the-badge&logo=googlechrome&logoColor=FFB47A)](https://sarthakviche.vercel.app/)
 
 <a href="https://github.com/sarthakviche">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=FFB47A&center=true&vCenter=true&width=700&height=36&lines=Open-source+stock+research+with+Belfort;GST+automation+running+for+real+businesses;AutoYield-AI+accepted+at+IEEE;Models+%E2%86%92+APIs+%E2%86%92+interfaces+%E2%86%92+shipped" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=FFB47A&center=true&vCenter=true&width=700&height=36&lines=Relay%3A+governed+AI+for+HR+work;HaatSetu%3A+a+maker+speaks%2C+her+product+sells;GST+automation+running+for+real+businesses;Open-source+stock+research+with+Belfort;AutoYield-AI+accepted+at+IEEE;Models+%E2%86%92+APIs+%E2%86%92+interfaces+%E2%86%92+shipped" alt="typing intro" />
 </a>
 
 </div>
 
 ## 🎯 About Me
 
-I'm a student in Pune who builds AI products end to end: the model, the backend, the interface, and the part where real people actually use it. My work sits where machine learning meets Indian finance and regulation.
+I'm a student in Pune who builds AI products end to end: the model, the backend, the interface, and the part where real people actually use it. Right now that means governed AI workflows and voice-first commerce for artisans, on top of a long streak in Indian finance and regulation.
 
 <table>
 <tr>
@@ -42,10 +43,14 @@ Computer vision and explainable models, from training to dashboard.
 
 <div align="center">
 
-<a href="https://github.com/sarthakviche/belfort"><img width="49%" src="assets/belfort.svg" alt="Belfort" /></a>
+<a href="https://github.com/DevanshNarlawar06/voyagehack-relay"><img width="49%" src="assets/relay.svg" alt="Relay" /></a>
+<a href="https://github.com/DevanshNarlawar06/Tech-4-Bharat-Haathsetu"><img width="49%" src="assets/haatsetu.svg" alt="HaatSetu" /></a>
 <a href="https://github.com/sarthakviche/m1m-business-workflow-agent"><img width="49%" src="assets/munim.svg" alt="Munim" /></a>
+<a href="https://github.com/sarthakviche/belfort"><img width="49%" src="assets/belfort.svg" alt="Belfort" /></a>
 <a href="https://github.com/sarthakviche/AutoYeildAI"><img width="49%" src="assets/autoyield.svg" alt="AutoYield-AI" /></a>
 <a href="https://github.com/sarthakviche/SERA-Securities-Engine-for-Regulatory-Action"><img width="49%" src="assets/sera.svg" alt="SERA" /></a>
+
+**Try them live:** [Relay](https://relay-hr-console.vercel.app) · [HaatSetu](https://haathsetu.vercel.app/landing) · [Munim](https://munim-landing.vercel.app) · [Belfort](https://belfort-ai-learn.vercel.app/)
 
 </div>
 
@@ -53,7 +58,7 @@ Computer vision and explainable models, from training to dashboard.
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,flask,nodejs,react,ts,js,tailwind,docker,git,linux,c,cpp&perline=15&theme=dark" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,fastapi,flask,nodejs,react,ts,js,tailwind,nextjs,postgres,supabase,docker,git,linux,c,cpp&perline=15&theme=dark" alt="tech stack" />
 
 </div>
 
@@ -61,7 +66,8 @@ Computer vision and explainable models, from training to dashboard.
 
 ```console
 sarthak@pune:~$ cat now.txt
-> shipping Belfort and Munim to more users
+> building Relay and HaatSetu
+> shipping Munim and Belfort to more users
 > building agent workflows that run unattended
 > getting better at systems, not just models
 ```
